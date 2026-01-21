@@ -3,7 +3,6 @@ import { View, ScrollView, StyleSheet } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { Card, Title, Paragraph, Button, useTheme, Text } from 'react-native-paper';
-import { VictoryPie, VictoryChart, VictoryLine, VictoryAxis } from 'victory-native';
 import { useApp } from '../context/AppContext';
 import { RootStackParamList } from '../navigation/AppNavigator';
 import { formatCurrency } from '../utils/formatters';

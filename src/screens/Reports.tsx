@@ -16,7 +16,7 @@ import {
   VictoryAxis,
   VictoryTheme,
   VictoryLabel,
-} from 'victory-native';
+} from 'victory';
 import { useApp } from '../context/AppContext';
 import { formatCurrency } from '../utils/formatters';
 
@@ -187,7 +187,7 @@ const Reports = () => {
               }
               style={{
                 labels: {
-                  fill: colors.text,
+                  fill: colors.onSecondary,
                   fontSize: 12,
                 },
               }}
@@ -220,7 +220,7 @@ const Reports = () => {
               <VictoryAxis
                 style={{
                   tickLabels: {
-                    fill: colors.text,
+                    fill: colors.onSecondary,
                     fontSize: 10,
                   },
                 }}
@@ -230,7 +230,7 @@ const Reports = () => {
                 tickFormat={(tick) => formatCurrency(tick)}
                 style={{
                   tickLabels: {
-                    fill: colors.text,
+                    fill: colors.onSecondary,
                     fontSize: 10,
                   },
                 }}
